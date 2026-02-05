@@ -25,7 +25,7 @@ def turn_bson_to_jsonFile(jsonFileName):
     bdata = bsonFile.read()
 
     # Prepare the output directory
-    dst = Path("../../QA_data_checks/resources/jsonFiles")
+    dst = Path("../../Officiating_DataTesting/resources/jsonFiles")
     dst.mkdir(parents=True, exist_ok=True)
 
     # Create the JSON file name
@@ -50,7 +50,7 @@ def turn_bson_to_jsonFiles(gameDetails, dataType):
         bson_reader = BsonReader(fileName)
         bdata = bson_reader.read()
         keyData = bdata[0]
-        dstPath = Path("../../QA_DataTesting/resources/jsonFiles/fromBson")
+        dstPath = Path("../../Officiating_DataTesting/resources/jsonFiles/fromBson")
         dst = dstPath / gameDetails / dataType
         dst.mkdir(parents=True, exist_ok=True)  # Create the directory if it doesn't exist
         n = file.split(".")[0]
